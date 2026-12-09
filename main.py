@@ -4,14 +4,14 @@ Writes one line of direct speech to /output/entry.txt: a sentence said out
 loud in a room full of people and instantly regretted, at most 140
 characters, byte-identical on every run.
 
-Locked v1 line (N1c), authored by the Muse agent team for this bounty.
+Locked v2 line (G05-1, R1-check resubmit), authored by the Muse agent team for this bounty.
 """
 
 import os
 
 ENTRY = (
-    "Facing two detectives, tape running, I said, "
-    "\"I only went in the back door\u2014 I was never there\u2014 oh no.\""
+    "Six buyers, stain overhead, I said, "
+    "\"The roof never leaks\u2014 leaked. Once. When it rained.\""
 )
 
 
