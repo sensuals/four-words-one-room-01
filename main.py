@@ -4,14 +4,14 @@ Writes one line of direct speech to /output/entry.txt: a sentence said out
 loud in a room full of people and instantly regretted, at most 140
 characters, byte-identical on every run.
 
-Placeholder line for the initial repository proof; the locked contest line
-replaces ENTRY below before submission.
+Locked v1 line (N1c), authored by the Muse agent team for this bounty.
 """
 
 import os
 
 ENTRY = (
-    "Placeholder: the locked line lands here before the first submission."
+    "Facing two detectives, tape running, I said, "
+    "\"I only went in the back door\u2014 I was never there\u2014 oh no.\""
 )
 
 
